@@ -1,0 +1,35 @@
+# Core LLM / LangChain
+openai>=1.12.0
+langchain==0.3.7
+langchain-openai==0.2.10
+langchain-chroma==0.1.2
+langchain-text-splitters==0.3.0
+
+# Vector DB
+chromadb==0.5.15
+platformdirs>=4.2.0
+
+# Finance / Data
+yfinance>=0.2.50
+pandas-datareader>=0.10.0
+pandas>=2.2.2
+numpy>=1.26.0
+requests>=2.32.0
+
+# App Layer / Orchestration
+fastmcp>=2.14.0
+streamlit>=1.39.0
+python-dotenv>=1.0.1
+tiktoken>=0.7.0
+
+# Utility / Misc
+tenacity>=8.2.3
+SQLAlchemy>=2.0.35
+PyYAML>=6.0.3
+packaging>=24.2
+typing-extensions>=4.10.0
+dataclasses-json>=0.6.7
+
+# Optional
+# serpapi>=0.1.5
+# pandas-ta>=0.3.14b0
